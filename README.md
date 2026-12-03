@@ -12,7 +12,7 @@
 ![Total Stars][stars-shield]
 ![Commits][commits-shield]
 
-A dedicated Software Engineer with **over 2 years of experience** designing, building, and deploying production-grade web and mobile applications, both in professional industry settings and through **freelance projects**. Proficient in integrating **AI-assisted development** workflows to accelerate the software engineering cycle without compromising code quality.
+A dedicated Software Engineer with **over 2 years of experience** designing, building, and deploying production-grade web, mobile, and even desktop applications, both in _professional industry environments_ and through _freelance projects_. Proficient in integrating **AI-assisted development** workflows to accelerate software engineering cycles without sacrificing code quality.
 
 ---
 
