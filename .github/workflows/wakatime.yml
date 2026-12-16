@@ -2,8 +2,9 @@ name: Wakatime
 
 on:
     workflow_dispatch: # Allow manual trigger
-    schedule:
-        - cron: "0 0 * * *" # Runs at 7:00 AM WIB daily
+    # Disabled while replaced by Language Analytics
+    # schedule:
+    #     - cron: "0 0 * * *" # Runs at 7:00 AM WIB daily
 
 jobs:
     update-waka-time:

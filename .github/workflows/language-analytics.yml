@@ -1,0 +1,40 @@
+name: Language Analytics
+
+on:
+    workflow_dispatch:
+    schedule:
+        - cron: "0 0 * * *" # Runs at 7:00 AM WIB daily
+
+permissions:
+    contents: write
+
+jobs:
+    update-language-analytics:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v5
+
+            - name: Generate light language analytics
+              uses: StefVuck/Github-Language-Stats@v1.2.0
+              with:
+                  github_token: ${{ secrets.STATS_TOKEN }}
+                  visualization_types: "leaderboard"
+                  output_path: "stats/light"
+                  exclude_languages: "HTML,CSS"
+                  include_forks: "false"
+                  dark_mode: "false"
+                  use_loc: "false"
+                  commit_message: "chore: update language analytics (light)"
+
+            - name: Generate dark language analytics
+              uses: StefVuck/Github-Language-Stats@v1.2.0
+              with:
+                  github_token: ${{ secrets.STATS_TOKEN }}
+                  visualization_types: "leaderboard"
+                  output_path: "stats/dark"
+                  exclude_languages: "HTML,CSS"
+                  include_forks: "false"
+                  dark_mode: "true"
+                  use_loc: "false"
+                  commit_message: "chore: update language analytics (dark)"

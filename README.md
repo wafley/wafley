@@ -23,18 +23,13 @@ Follow my other accounts to see my other contributions:
 
 ---
 
-## This week in code
+## Language Analytics
 
-<!--START_SECTION:waka-->
-
-```bash
-Total Time: 5 mins
-
-HTML    5 mins                >>>>>>>>>>>>>>>>>>>>>>>>>   98.73 %
-Other   0 secs                -------------------------   01.27 %
-```
-
-<!--END_SECTION:waka-->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="stats/dark/leaderboard_by_weighted.png" />
+  <source media="(prefers-color-scheme: light)" srcset="stats/light/leaderboard_by_weighted.png" />
+  <img alt="Language Analytics" src="stats/dark/leaderboard_by_weighted.png" />
+</picture>
 
 <!-- LINKS & IMAGES -->
 
